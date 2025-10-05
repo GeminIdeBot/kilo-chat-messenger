@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kilo Chat</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <div id="auth-screen" class="container">
+        <h1>Добро пожаловать в Kilo Chat!</h1>
+        <input type="email" id="email" placeholder="Электронная почта">
+        <input type="password" id="password" placeholder="Пароль">
+        <button id="login-button">Войти</button>
+        <button id="signup-button">Зарегистрироваться</button>
+    </div>
+
+    <div id="chat-screen" class="container" style="display:none;">
+        <h1>Kilo Chat</h1>
+        <div id="messages"></div>
+        <input type="text" id="message-input" placeholder="Введите сообщение...">
+        <button id="send-button">Отправить</button>
+        <button id="logout-button">Выйти</button>
+    </div>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>
